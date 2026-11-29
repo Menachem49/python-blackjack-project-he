@@ -45,8 +45,6 @@ def want_to_draw():
         if choose == "S":
             return False
         
-def check_equals_twenty_one(current_plyer_cards: list) -> bool :
-    return calculate_sum(current_plyer_cards) == 21
 
 def check_winner(plyers_cards: list, computer_cards: list) -> str :
     return "Plyer" if calculate_sum(plyers_cards) > calculate_sum(computer_cards) else "Computer" if calculate_sum(plyers_cards) < calculate_sum(computer_cards) else "Draw"
